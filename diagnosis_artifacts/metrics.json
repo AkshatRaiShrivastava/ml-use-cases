@@ -1,0 +1,206 @@
+{
+  "train": {
+    "rows": 11971,
+    "percent": 59.855000000000004,
+    "exact_match_accuracy": 0.9999164647899089,
+    "macro_f1": 0.9999557326250553,
+    "faults": {
+      "Overheating": {
+        "accuracy": 0.9999164647899089,
+        "precision": 0.9994689325544344,
+        "recall": 1.0,
+        "f1": 0.999734395750332,
+        "support": 1882,
+        "roc_auc": 0.9999999999999999
+      },
+      "Bearing_Wear": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1554,
+        "roc_auc": 1.0
+      },
+      "Cavitation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 604,
+        "roc_auc": 1.0
+      },
+      "Leakage": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 329,
+        "roc_auc": 1.0
+      },
+      "Blockage": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 553,
+        "roc_auc": 1.0
+      },
+      "Impeller_Wear": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 665,
+        "roc_auc": 1.0
+      }
+    },
+    "known_fault_detection": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "anomaly": {
+      "accuracy": 0.683902765015454,
+      "precision": 0.8979357798165137,
+      "recall": 0.17485484591335418,
+      "f1": 0.2927102803738318
+    }
+  },
+  "validation": {
+    "rows": 4036,
+    "percent": 20.18,
+    "exact_match_accuracy": 0.9995044598612488,
+    "macro_f1": 0.9992101105845181,
+    "faults": {
+      "Overheating": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 590,
+        "roc_auc": 1.0
+      },
+      "Bearing_Wear": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 520,
+        "roc_auc": 1.0
+      },
+      "Cavitation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200,
+        "roc_auc": 0.9999999999999999
+      },
+      "Leakage": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 113,
+        "roc_auc": 1.0
+      },
+      "Blockage": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 191,
+        "roc_auc": 1.0
+      },
+      "Impeller_Wear": {
+        "accuracy": 0.9995044598612488,
+        "precision": 0.9905660377358491,
+        "recall": 1.0,
+        "f1": 0.995260663507109,
+        "support": 210,
+        "roc_auc": 0.9999937769148433
+      }
+    },
+    "known_fault_detection": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "anomaly": {
+      "accuracy": 0.6947472745292369,
+      "precision": 0.9074733096085409,
+      "recall": 0.17453798767967146,
+      "f1": 0.2927669345579793
+    }
+  },
+  "test": {
+    "rows": 3993,
+    "percent": 19.965,
+    "exact_match_accuracy": 0.9972451790633609,
+    "macro_f1": 0.9968679619992642,
+    "faults": {
+      "Overheating": {
+        "accuracy": 0.9984973703981969,
+        "precision": 0.9897435897435898,
+        "recall": 1.0,
+        "f1": 0.9948453608247423,
+        "support": 579,
+        "roc_auc": 1.0
+      },
+      "Bearing_Wear": {
+        "accuracy": 0.9997495617330328,
+        "precision": 0.9980582524271845,
+        "recall": 1.0,
+        "f1": 0.9990281827016521,
+        "support": 514,
+        "roc_auc": 1.0
+      },
+      "Cavitation": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 195,
+        "roc_auc": 1.0
+      },
+      "Leakage": {
+        "accuracy": 0.9997495617330328,
+        "precision": 0.990990990990991,
+        "recall": 1.0,
+        "f1": 0.995475113122172,
+        "support": 110,
+        "roc_auc": 1.0
+      },
+      "Blockage": {
+        "accuracy": 0.9997495617330328,
+        "precision": 1.0,
+        "recall": 0.9941520467836257,
+        "f1": 0.9970674486803519,
+        "support": 171,
+        "roc_auc": 1.0
+      },
+      "Impeller_Wear": {
+        "accuracy": 0.9994991234660656,
+        "precision": 0.9896373056994818,
+        "recall": 1.0,
+        "f1": 0.9947916666666666,
+        "support": 191,
+        "roc_auc": 1.0
+      }
+    },
+    "known_fault_detection": {
+      "accuracy": 0.9989982469321312,
+      "precision": 0.9971550497866287,
+      "recall": 1.0,
+      "f1": 0.9985754985754985
+    },
+    "anomaly": {
+      "accuracy": 0.6982218883045329,
+      "precision": 0.8924302788844621,
+      "recall": 0.15977175463623394,
+      "f1": 0.2710223835450696
+    }
+  }
+}

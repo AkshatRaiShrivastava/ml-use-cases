@@ -1,0 +1,114 @@
+{
+  "pumps": {
+    "PUMP_01": {
+      "split": "calibration",
+      "role": "healthy_only"
+    },
+    "PUMP_02": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_03": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_04": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_05": {
+      "split": "calibration",
+      "role": "healthy_only"
+    },
+    "PUMP_06": {
+      "split": "test",
+      "role": "fault_episodes"
+    },
+    "PUMP_07": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_08": {
+      "split": "test",
+      "role": "fault_episodes"
+    },
+    "PUMP_09": {
+      "split": "test",
+      "role": "healthy_control"
+    },
+    "PUMP_10": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_11": {
+      "split": "test",
+      "role": "fault_episodes"
+    },
+    "PUMP_12": {
+      "split": "test",
+      "role": "fault_episodes"
+    },
+    "PUMP_13": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_14": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_15": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_16": {
+      "split": "calibration",
+      "role": "healthy_only"
+    },
+    "PUMP_17": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_18": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_19": {
+      "split": "train",
+      "role": "healthy_only"
+    },
+    "PUMP_20": {
+      "split": "train",
+      "role": "healthy_only"
+    }
+  },
+  "feature_columns_model_input": [
+    "temperature_c",
+    "x_rms_velocity",
+    "y_rms_velocity",
+    "z_rms_velocity",
+    "x_hf_acceleration",
+    "y_hf_acceleration",
+    "z_hf_acceleration",
+    "x_crest_factor",
+    "y_crest_factor",
+    "z_crest_factor"
+  ],
+  "evaluation_only_columns": [
+    "operating_mode",
+    "simulated_fault_type",
+    "simulated_fault_severity",
+    "fault_phase",
+    "is_fault",
+    "is_benign_transient",
+    "is_sensor_glitch",
+    "glitch_type",
+    "event_id"
+  ],
+  "identifier_columns": [
+    "timestamp",
+    "pump_id",
+    "reading_idx",
+    "split"
+  ],
+  "dataset_sha256": "1b24537656cad4ad11fab1ddf1741007fef9428d8bd52ccf4f201c4541ef5845"
+}

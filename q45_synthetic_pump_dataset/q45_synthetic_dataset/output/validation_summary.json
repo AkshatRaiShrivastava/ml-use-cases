@@ -1,0 +1,131 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "columns match schema (all files)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "model feature columns are exactly the 10 expected, in order",
+      "pass": true,
+      "detail": "temperature_c, x_rms_velocity, y_rms_velocity, z_rms_velocity, x_hf_acceleration, y_hf_acceleration, z_hf_acceleration, x_crest_factor, y_crest_factor, z_crest_factor"
+    },
+    {
+      "check": "features finite numeric (no NaN/inf)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "per-pump chronological, constant interval, contiguous rows",
+      "pass": true,
+      "detail": "interval=60s, 20 pumps"
+    },
+    {
+      "check": "readings per pump == config",
+      "pass": true,
+      "detail": "5000 per pump"
+    },
+    {
+      "check": "no pump appears in more than one split",
+      "pass": true,
+      "detail": "train=12; calibration=3; test=5"
+    },
+    {
+      "check": "split files together equal the combined file",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "train split is healthy-only (no fault, no sensor glitch)",
+      "pass": true,
+      "detail": "60,000 rows"
+    },
+    {
+      "check": "calibration split is healthy-only (no fault, no sensor glitch)",
+      "pass": true,
+      "detail": "15,000 rows"
+    },
+    {
+      "check": "no label/id column is a model feature",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "label columns internally consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "glitches only in configured splits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "test split has healthy and fault readings",
+      "pass": true,
+      "detail": "healthy=18,670, fault=6,330"
+    },
+    {
+      "check": "every configured fault type has the requested number of episodes",
+      "pass": true,
+      "detail": "{'bearing_wear': 3, 'cavitation': 3, 'imbalance': 3, 'looseness': 3, 'misalignment': 3, 'overheating': 3}"
+    },
+    {
+      "check": "each fault type spans subtle and severe severities",
+      "pass": true,
+      "detail": "{'bearing_wear': {'min': 0.11, 'max': 0.71}, 'cavitation': {'min': 0.2, 'max': 0.7}, 'imbalance': {'min': 0.23, 'max': 0.9}, 'looseness': {'min': 0.24, 'max': 0.96}, 'misalignment': {'min': 0.15, 'max': 0.88}, 'overheating': {'min': 0.22, 'max': 0.83}}"
+    },
+    {
+      "check": "all fault events are in test split only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "healthy readings exist before and after every fault episode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "fault episodes separated by the configured minimum gap",
+      "pass": true,
+      "detail": "smallest gap = 257 readings"
+    },
+    {
+      "check": "test split contains a healthy control pump with no faults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "physical-range sanity on non-glitch rows (vel/hf>=0, crest>=1, 5<=T<=130 C)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "all operating modes present; every pump has a stop/startup cycle",
+      "pass": true,
+      "detail": "{'running_normal': 39871, 'running_high': 32097, 'running_low': 22365, 'stopped': 4766, 'startup': 636, 'shutdown': 265}"
+    },
+    {
+      "check": "benign transients present in every split",
+      "pass": true,
+      "detail": "{'calibration': 21, 'test': 34, 'train': 81}"
+    },
+    {
+      "check": "replay windows are (window,10), built per pump only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "no fault type shifts all 10 channels by |z|>2 (faults not trivially visible everywhere)",
+      "pass": true,
+      "detail": "channels with |median z|>2 per type: {'bearing_wear': 5, 'cavitation': 3, 'imbalance': 2, 'looseness': 8, 'misalignment': 6, 'overheating': 1}"
+    },
+    {
+      "check": "re-running the generator with the saved config reproduces the CSV byte-for-byte",
+      "pass": true,
+      "detail": "1b24537656cad4ad..."
+    }
+  ],
+  "rows": 100000
+}

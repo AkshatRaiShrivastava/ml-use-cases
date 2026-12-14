@@ -1,0 +1,23 @@
+{
+  "threshold": 2.2373780488967907,
+  "train_rows": 60000,
+  "calibration_rows": 15000,
+  "test_rows": 25000,
+  "test_pumps": 5,
+  "scored_windows": 23485,
+  "fault_detection_rate": 0.1518167456556082,
+  "healthy_false_alarm_rate": 0.0603427755296358,
+  "benign_transient_alarm_rate": 0.0,
+  "sensor_glitch_alarm_rate": 0.002849002849002849,
+  "epochs": 6,
+  "fault_detection_errors": {
+    "true_positive": 961,
+    "false_positive": 1015,
+    "false_negative": 5369,
+    "true_negative": 16140
+  },
+  "fault_detection_accuracy": 0.7281669150521609,
+  "fault_detection_precision": 0.48633603238866396,
+  "fault_detection_recall": 0.1518167456556082,
+  "fault_detection_f1": 0.23139898868287984
+}

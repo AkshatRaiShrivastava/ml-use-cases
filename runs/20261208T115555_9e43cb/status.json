@@ -1,0 +1,28 @@
+{
+  "phase": "Training",
+  "closed": true,
+  "rows": 100,
+  "epochs": 15,
+  "training_loss": [
+    0.8905502557754517,
+    0.8849822878837585,
+    0.8799231648445129,
+    0.8751862049102783,
+    0.8705964088439941,
+    0.8659942746162415,
+    0.8612375855445862,
+    0.856196939945221,
+    0.8507524132728577,
+    0.8447929620742798,
+    0.8382204174995422,
+    0.8309606313705444,
+    0.8229766488075256,
+    0.8142833113670349,
+    0.8049504160881042
+  ],
+  "threshold": null,
+  "seed": 42,
+  "sample_minutes": 5,
+  "source": "Synthetic Q45-style features; no hardware, Modbus or InfluxDB connection",
+  "policy": "100 healthy baseline rows, fixed scaler; train; 60 separate healthy calibration windows; frozen model and threshold during monitoring. Alert after 3 consecutive flags."
+}

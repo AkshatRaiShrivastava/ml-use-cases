@@ -1,0 +1,238 @@
+{
+  "seed": 42,
+  "n_pumps": 20,
+  "n_readings": 5000,
+  "sample_interval_s": 60,
+  "start_time": "2026-01-05 00:00:00",
+  "split_fractions": {
+    "train": 0.6,
+    "calibration": 0.15,
+    "test": 0.25
+  },
+  "healthy_control_test_pumps": 1,
+  "fault_types": [
+    "bearing_wear",
+    "imbalance",
+    "misalignment",
+    "cavitation",
+    "overheating",
+    "looseness"
+  ],
+  "episodes_per_fault_type": 3,
+  "severity_bands": [
+    [
+      0.1,
+      0.25
+    ],
+    [
+      0.3,
+      0.55
+    ],
+    [
+      0.65,
+      1.0
+    ]
+  ],
+  "label_min_severity": 0.05,
+  "maintenance_recovery_prob": 0.7,
+  "onset_minutes": [
+    90,
+    240
+  ],
+  "persist_minutes": [
+    120,
+    300
+  ],
+  "maintenance_stop_minutes": [
+    20,
+    45
+  ],
+  "gradual_recovery_minutes": [
+    40,
+    90
+  ],
+  "shutdown_ramp_min": 5,
+  "startup_ramp_min": 12,
+  "min_healthy_before_min": 400,
+  "min_gap_between_events_min": 250,
+  "min_healthy_after_min": 300,
+  "event_margin_min": 30,
+  "random_stops_per_pump": 1.5,
+  "random_stop_minutes": [
+    30,
+    180
+  ],
+  "transients_per_pump": 6,
+  "glitches_per_pump_in_glitch_splits": 20,
+  "glitch_splits": [
+    "test"
+  ],
+  "glitch_type_probs": {
+    "spike": 0.5,
+    "dropout": 0.25,
+    "stuck": 0.25
+  },
+  "mode_thresholds": [
+    0.665,
+    0.875
+  ],
+  "load_levels": [
+    0.55,
+    0.78,
+    0.97
+  ],
+  "pump_baseline": {
+    "ambient_c_mean": 24.0,
+    "ambient_c_sd": 2.0,
+    "temp_rise_full_load_c": [
+      30.0,
+      42.0
+    ],
+    "thermal_tau_min": [
+      18.0,
+      40.0
+    ],
+    "rms_velocity_mm_s_x_full_load": 1.6,
+    "rms_velocity_log_sd": 0.25,
+    "hf_acceleration_g_x_full_load": 0.35,
+    "hf_acceleration_log_sd": 0.3,
+    "crest_factor_range": [
+      3.0,
+      3.8
+    ]
+  },
+  "fault_profiles": {
+    "bearing_wear": {
+      "temp_add_c": 6.0,
+      "vel_gain": [
+        0.3,
+        0.3,
+        0.1
+      ],
+      "hf_gain": [
+        2.5,
+        2.2,
+        0.8
+      ],
+      "crest_add": [
+        1.8,
+        1.5,
+        0.5
+      ],
+      "load_exponent": 0.5,
+      "intermittency": 0.1,
+      "extra_noise_hf": 0.1,
+      "extra_noise_vel": 0.0
+    },
+    "imbalance": {
+      "temp_add_c": 1.0,
+      "vel_gain": [
+        1.6,
+        1.4,
+        0.15
+      ],
+      "hf_gain": [
+        0.1,
+        0.1,
+        0.0
+      ],
+      "crest_add": [
+        -0.3,
+        -0.3,
+        0.0
+      ],
+      "load_exponent": 2.0,
+      "intermittency": 0.0,
+      "extra_noise_hf": 0.0,
+      "extra_noise_vel": 0.0
+    },
+    "misalignment": {
+      "temp_add_c": 9.0,
+      "vel_gain": [
+        0.5,
+        0.5,
+        1.8
+      ],
+      "hf_gain": [
+        0.4,
+        0.4,
+        0.6
+      ],
+      "crest_add": [
+        0.2,
+        0.2,
+        0.4
+      ],
+      "load_exponent": 1.0,
+      "intermittency": 0.0,
+      "extra_noise_hf": 0.0,
+      "extra_noise_vel": 0.0
+    },
+    "cavitation": {
+      "temp_add_c": 0.5,
+      "vel_gain": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "hf_gain": [
+        2.5,
+        2.5,
+        2.0
+      ],
+      "crest_add": [
+        1.0,
+        1.0,
+        0.8
+      ],
+      "load_exponent": 2.0,
+      "intermittency": 0.5,
+      "extra_noise_hf": 0.25,
+      "extra_noise_vel": 0.0
+    },
+    "overheating": {
+      "temp_add_c": 28.0,
+      "vel_gain": [
+        0.1,
+        0.1,
+        0.05
+      ],
+      "hf_gain": [
+        0.3,
+        0.3,
+        0.2
+      ],
+      "crest_add": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "load_exponent": 1.0,
+      "intermittency": 0.0,
+      "extra_noise_hf": 0.0,
+      "extra_noise_vel": 0.0
+    },
+    "looseness": {
+      "temp_add_c": 1.5,
+      "vel_gain": [
+        0.9,
+        0.9,
+        0.7
+      ],
+      "hf_gain": [
+        0.8,
+        0.8,
+        0.5
+      ],
+      "crest_add": [
+        1.2,
+        1.2,
+        1.0
+      ],
+      "load_exponent": 0.5,
+      "intermittency": 0.3,
+      "extra_noise_hf": 0.0,
+      "extra_noise_vel": 0.15
+    }
+  }
+}
