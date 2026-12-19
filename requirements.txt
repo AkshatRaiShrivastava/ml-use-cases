@@ -1,0 +1,20 @@
+# Core data and ML
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+scipy>=1.12
+joblib>=1.3
+
+# Forecasting models (DS-21 / DS-22)
+statsmodels>=0.14
+lightgbm>=4.0
+
+# Q45 autoencoder and simulation
+torch>=2.2
+
+# Streamlit application
+streamlit>=1.40
+
+# Optional dataset/plot utilities used by the synthetic-data tools
+matplotlib>=3.8
+pyarrow>=15.0

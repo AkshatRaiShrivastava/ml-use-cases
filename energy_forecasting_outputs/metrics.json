@@ -1,0 +1,36 @@
+{
+  "DS-21": {
+    "dataset": "DS-21 PJM AEP hourly",
+    "rows": 5000,
+    "test_rows": 168,
+    "baseline": "SARIMA",
+    "advanced": "LightGBM",
+    "baseline_metrics": {
+      "rmse": 1401.3825034567394,
+      "mae": 1098.0610318780004,
+      "mape_percent": 7.493878717874845
+    },
+    "advanced_metrics": {
+      "rmse": 142.4613462629479,
+      "mae": 114.86725099376933,
+      "mape_percent": 0.7742922162715516
+    }
+  },
+  "DS-22": {
+    "dataset": "DS-22 Appliances Energy",
+    "rows": 19735,
+    "test_rows": 1973,
+    "baseline": "Random Forest",
+    "advanced": "LightGBM",
+    "baseline_metrics": {
+      "rmse": 96.22986182557376,
+      "mae": 68.39665808910918,
+      "mape_percent": 87.62029926395026
+    },
+    "advanced_metrics": {
+      "rmse": 92.94658356621001,
+      "mae": 60.06328152013683,
+      "mape_percent": 70.68952925026764
+    }
+  }
+}
